@@ -1,0 +1,83 @@
+{
+  "extended": {
+    "message": "扩展"
+  },
+  "extendedTitle": {
+    "message": "扩展设置"
+  },
+  "extended_page_title": {
+    "message": "悬浮按钮"
+  },
+  "extended_page_description": {
+    "message": "启用后，页面将显示一个悬浮按钮，用于激活扩展"
+  },
+  "domainFlag": {
+    "message": "域名标识"
+  },
+  "domainFlag_description": {
+    "message": "填写后，扩展将记录最新的标识页面，打开非标识页面时，通信数据将继续发送给记录的标识页面"
+  },
+  "serviceAddress": {
+    "message": "服务地址"
+  },
+  "serviceAddress_description": {
+    "message": "扩展与服务端交互地址将替换成当前填写的服务地址"
+  },
+  "callout": {
+    "message": "呼叫"
+  },
+  "calloutTitle": {
+    "message": "呼叫设置"
+  },
+  "callout_page_title": {
+    "message": "页面号码识别"
+  },
+  "callout_page_description": {
+    "message": "启用后，可以自动识别页面上的电话号码，并直接调用插件进行呼叫"
+  },
+  "callback": {
+    "message": "回调"
+  },
+  "callbackTitle": {
+    "message": "回调设置"
+  },
+  "callback_page_title": {
+    "message": "扩展来电弹屏"
+  },
+  "callback_page_description": {
+    "message": "控制旧 CC 账号的来电弹屏。Omni 账号使用平台的弹屏设置。"
+  },
+  "select": {
+    "message": "请选择"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "callbackURL": {
+    "message": "回调URL"
+  },
+  "supportedVariables": {
+    "message": "支持的变量"
+  },
+  "callerNumber": {
+    "message": "主叫号码"
+  },
+  "calleeNumber": {
+    "message": "被叫号码"
+  },
+  "sipNumber": {
+    "message": "SIP号码"
+  },
+  "agentAccount": {
+    "message": "坐席账号"
+  },
+  "groupNames": {
+    "message": "坐席组名称"
+  },
+  "campaignId": {
+    "message": "活动ID"
+  },
+  "callId": {
+    "message": "呼叫ID"
+  }
+}

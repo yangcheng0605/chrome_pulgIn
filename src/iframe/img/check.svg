@@ -1,0 +1,12 @@
+<svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.01">
+<rect x="2.37141" y="1.53413" width="8.93173" height="8.93173" stroke="white" stroke-width="0.0682667"/>
+<rect x="1.62141" y="0.784133" width="10.4317" height="10.4317" rx="4.74453" stroke="white" stroke-width="0.0682667"/>
+<rect x="3.12141" y="0.784133" width="7.43173" height="10.4317" stroke="white" stroke-width="0.0682667"/>
+<rect x="1.62141" y="2.28413" width="10.4317" height="7.43173" stroke="white" stroke-width="0.0682667"/>
+<path d="M6.83728 0V12" stroke="white" stroke-width="0.0682667"/>
+<path d="M0.83728 6H12.8373" stroke="white" stroke-width="0.0682667"/>
+<rect x="3.87141" y="3.03413" width="5.93173" height="5.93173" stroke="#979797" stroke-width="0.0682667"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1.66131 6.14876C1.54785 6.2918 1.56866 6.49164 1.69738 6.62017L4.53599 9.45458C4.74455 9.66284 5.0772 9.67169 5.2798 9.46938L11.7918 2.96702C11.9281 2.83088 11.9376 2.62473 11.8075 2.49486L11.6581 2.34563C11.5385 2.22628 11.3249 2.21685 11.1886 2.32748L5.12126 7.24987C5.00818 7.34161 4.79974 7.35214 4.67862 7.2713L2.38251 5.73876C2.23874 5.64281 2.03533 5.67724 1.92659 5.81432L1.66131 6.14876Z" fill="#00A062"/>
+</svg>

@@ -1,0 +1,26 @@
+// Preserve component layouts while Ant Design Vue owns control behavior.
+.workbench-controls() {
+  :deep(*:focus),
+  :deep(*:focus-visible),
+  :deep(.ant-input-affix-wrapper-focused),
+  :deep(.ant-radio-button-wrapper:focus-within),
+  :deep(.ant-checkbox-input:focus + .ant-checkbox-inner),
+  :deep(.ant-radio-input:focus + .ant-radio-inner),
+  :deep(.ant-picker-focused),
+  :deep(.ant-select-focused .ant-select-selector) {
+    outline: none !important;
+    outline-offset: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+// Scoped to each component's own Button roots, leaving Picker/Select internals intact.
+.workbench-button-layout() {
+  :where(button.ant-btn) {
+    height: auto;
+    white-space: normal;
+    line-height: inherit;
+    text-shadow: none;
+    box-shadow: none;
+  }
+}

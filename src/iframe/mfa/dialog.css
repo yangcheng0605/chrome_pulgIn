@@ -1,0 +1,28 @@
+.mfa-auth-dialog .ant-modal-content { border-radius: 20px; overflow: hidden; }
+.mfa-auth-dialog .ant-modal-header { padding: 28px 28px 0; border: 0; }
+.mfa-auth-dialog .ant-modal-body { padding: 6px 28px 28px; }
+.mfa-auth-dialog .mfa-mark { display: grid; place-items: center; width: 44px; height: 44px; background: #e1f5eb; border-radius: 13px; color: #14724e; font-size: 24px; }
+.mfa-auth-dialog .mfa-heading { display: block; margin-top: 14px; font-size: 25px; line-height: 1.3; font-weight: 600; color: #172e2a; }
+.mfa-auth-dialog .mfa-description { margin: 0; color: #576960; }
+.mfa-auth-dialog .mfa-policy-notice { margin: 16px 0; padding: 10px 14px; border-radius: 8px; background: #f0f6fb; color: #304d62; line-height: 1.5; }
+.mfa-auth-dialog .mfa-panel { display: grid; justify-items: center; gap: 8px; padding: 16px; margin: 18px 0; background: #f4f8f5; border: 1px solid #dce9e0; border-radius: 13px; text-align: center; }
+.mfa-auth-dialog .mfa-panel small { color: #496254; }
+.mfa-auth-dialog .mfa-qr { padding: 16px; background: #fff; border-radius: 7px; }
+.mfa-auth-dialog label { display: block; margin: 20px 0 7px; font-weight: 600; }
+.mfa-auth-dialog .mfa-entry { position: relative; }
+.mfa-auth-dialog .mfa-digits { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.mfa-auth-dialog .mfa-digits span { display: grid; place-items: center; height: 48px; border: 1px solid #cbd9d1; border-radius: 9px; color: #172e2a; font-size: 23px; font-variant-numeric: tabular-nums; }
+.mfa-auth-dialog .mfa-entry:focus-within .current { outline: 2px solid #137951; background: #f4fbf7; }
+.mfa-auth-dialog .mfa-entry input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: text; font-size: 16px; }
+.mfa-auth-dialog [role="alert"] { margin: 8px 0 0; color: #ad332a; }
+.mfa-auth-dialog .ant-btn-primary { margin-top: 20px; width: 100%; height: auto; min-height: 44px; border-radius: 9px; font-weight: 600; }
+.mfa-auth-dialog .ant-btn-primary:not(:disabled) { background: #14754e; border-color: #14754e; }
+.mfa-auth-dialog .ant-btn-primary:disabled { background: #e6ede8; color: #677a6d; border-color: #e6ede8; }
+
+@media (max-width: 420px) {
+  .mfa-auth-dialog .ant-modal-content { padding: 18px; }
+  .mfa-auth-dialog .ant-modal-header, .mfa-auth-dialog .ant-modal-body { padding: 0; }
+  .mfa-auth-dialog .mfa-panel { margin: 10px 0; padding: 8px; }
+  .mfa-auth-dialog .mfa-heading { font-size: 21px; margin: 8px 0; }
+  .mfa-auth-dialog .mfa-digits { gap: 4px; }
+}

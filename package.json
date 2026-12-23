@@ -1,5 +1,5 @@
 {
-  "name": "chrome_plugin",
+  "name": "NXLink",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -10,6 +10,7 @@
   "dependencies": {
     "ant-design-vue": "^4.2.1",
     "axios": "^1.7.2",
+    "benz-amr-recorder": "1.1.5",
     "copy-webpack-plugin": "^12.0.2",
     "core-js": "^3.8.3",
     "dayjs": "^1.11.11",
@@ -17,9 +18,12 @@
     "js-md5": "^0.8.3",
     "less": "^4.2.0",
     "less-loader": "^12.2.0",
+    "qrcodejs2-fix": "0.0.1",
+    "recorder-core": "1.3.25011100",
     "vue": "^3.2.13",
     "vue-i18n": "^9.13.1",
-    "vue-router": "^4.3.2"
+    "vue-router": "^4.3.2",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
     "@babel/core": "^7.12.16",

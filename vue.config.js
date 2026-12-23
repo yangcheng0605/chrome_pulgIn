@@ -1,12 +1,8 @@
-// const { defineConfig } = require('@vue/cli-service')
-// module.exports = defineConfig({
-// })
-
-
-
+const { defineConfig } = require('@vue/cli-service')
 const CopyWebpackPlugin = require("copy-webpack-plugin");
 const path = require("path");
 
+const baseURL = process.env.VUE_APP_BASE_PLAT
 const copyFiles = [
   {
     from: path.resolve(`src/manifest.json`),
@@ -15,6 +11,18 @@ const copyFiles = [
   {
     from: path.resolve("src/assets"),
     to: path.resolve("dist/assets"),
+  },
+  {
+    from: path.resolve(`src/assets/styles.less`),
+    to: `${path.resolve("dist")}/css/styles.less`,
+  },
+  {
+    from: path.resolve(`src/content/content.css`),
+    to: `${path.resolve("dist")}/css/content.css`,
+  },
+  {
+    from: path.resolve(`src/_locales`),
+    to: `${path.resolve("dist")}/_locales`,
   },
 ];
 
@@ -30,7 +38,7 @@ const pages = {};
  * popup 和 devtool 都需要html文件
  * 因此 chromeName 还可以添加devtool
  */
-const chromeName = ["popup",'test'];
+const chromeName = ["popup", "options"];
 
 chromeName.forEach((name) => {
   pages[name] = {
@@ -40,7 +48,7 @@ chromeName.forEach((name) => {
   };
 });
 
-module.exports = {
+module.exports = defineConfig({
   pages,
   // 生产环境是否生成 sourceMap 文件
   productionSourceMap: false,
@@ -59,6 +67,11 @@ module.exports = {
     optimization: {
       splitChunks: false,
     },
+    resolve: {
+      alias: {
+        '@': path.resolve('src')
+      }
+    }
   },
   css: {
     extract: {
@@ -74,7 +87,7 @@ module.exports = {
     https: true,
     proxy: {
         '/admin/saas_plat': {
-            target: 'https://testnxlink.nxcloud.com', // 10.75.25.5:8003 http://10.75.25.7:8003
+            target: baseURL, // 10.75.25.5:8003 http://10.75.25.7:8003
             changeOrigin: true,
             // pathRewrite: {
             //     '^/saas_plat': '/'
@@ -82,18 +95,18 @@ module.exports = {
         },
         '/home/api': {
             // 10.75.25.4:8993
-            target: 'https://testnxlink.nxcloud.com', // 10.75.25.5:8002 https://devmkt.nxcloud.com
+            target: baseURL, // 10.75.25.5:8002 https://devmkt.nxcloud.com
             changeOrigin: true,
             // pathRewrite: {
             //     '^/home/api': '/'
             // }
         },
         '/admin/cdp': {
-            target: 'https://testnxlink.nxcloud.com', // 10.75.25.5:8002 https://devmkt.nxcloud.com
+            target: baseURL, // 10.75.25.5:8002 https://devmkt.nxcloud.com
             changeOrigin: true,
         },
         '/pubilc': {
-            target: 'https://testmkt.nxcloud.com', // 10.75.25.5:8002 https://devmkt.nxcloud.com
+            target: process.env.VUE_APP_BASE_PLAT_MKT, // 10.75.25.5:8002 https://devmkt.nxcloud.com
             changeOrigin: true,
             pathRewrite: {
                 '^/pubilc': '/'
@@ -107,21 +120,24 @@ module.exports = {
             }
         },
         '/fs': {
-            target: 'https://testnxlink.nxcloud.com',
+            target: baseURL,
             changeOrigin: true
         },
         '/api': {
-            target: 'https://testnxlink.nxcloud.com',
+            target: baseURL,
             changeOrigin: true
         },
         '/callcentre': {
-            target: 'https://testnxlink.nxcloud.com',
+            target: baseURL,
             changeOrigin: true
         },
         '/saas_plat': {
-            target: 'https://testnxlink.nxcloud.com',
+            target: baseURL,
             changeOrigin: true
         },
     }
   },
-};
+ 
+})
+// module.exports = {
+// };

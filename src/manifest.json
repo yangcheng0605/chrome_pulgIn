@@ -1,9 +1,10 @@
 {
     "manifest_version": 3,
-    "name": "AICC",
-    "description": "AICC",
-    "version": "1.0.0",
+    "name": "NXLink",
+    "description": "NXLink",
+    "version": "2.7.12.15",
     "icons": {
+        "16": "assets/logo.png",  
         "48": "assets/logo.png",  
         "128": "assets/logo.png"
       },
@@ -17,6 +18,7 @@
     "background": {
         "service_worker": "js/background.js"
     },
+    "default_locale": "en",
     "homepage_url": "https://help.nxcloud.com/nxlink",
     "content_scripts": [
         {
@@ -29,20 +31,29 @@
             "js": [
                 "js/content.js"
             ],
+            "css": ["css/content.css"],
             "run_at": "document_end"
         }
     ],
-    "host_permissions": ["http://*/*", "https://*/*"],
+    "host_permissions": [
+        "http://*.nxcloud.com/*", 
+        "https://*.nxcloud.com/*",
+        "https://mkt.nxcloud.com/*",
+        "https://testmkt.nxcloud.com/*",
+        "https://idn.nxlink.ai/*",
+        "https://sit2025.nxlink.ai/*",
+        "https://dev2025.nxlink.ai/*",
+        "https://goss.oss-cn-hongkong.aliyuncs.com/*"
+    ],
     "permissions": [
         "activeTab",
-        "declarativeContent",
         "storage",
-        "cookies",
+        "contextMenus",
         "notifications",
         "tabs",
-        "webNavigation",
-        "nativeMessaging"
+        "system.display"
     ],
+    "options_page": "options.html",
     "content_security_policy": {
         "extension_pages": "script-src 'self'; object-src 'self'"
     },
@@ -58,4 +69,3 @@
         }
     ]
   }
-  

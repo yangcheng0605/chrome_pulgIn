@@ -1,0 +1,32 @@
+// Shared layout only; interaction states are supplied by Ant Design Vue.
+.customer-button-layout() {
+  .ant-btn {
+    height: auto;
+    box-shadow: none;
+    white-space: normal;
+  }
+}
+
+.customer-tab-bar(@height: 44px; @selected: #079864; @weight: 800; @bar-height: 3px; @bar-color: #10b879) {
+  :deep(.ant-tabs-nav) {
+    margin: 0;
+  }
+  :deep(.ant-tabs-tab) {
+    min-height: @height;
+    padding: 10px 0;
+    color: inherit;
+    font-size: 12px;
+  }
+  :deep(.ant-tabs-tab-active .ant-tabs-tab-btn) {
+    color: @selected;
+    font-weight: @weight;
+  }
+  :deep(.ant-tabs-ink-bar) {
+    height: @bar-height;
+    border-radius: 3px 3px 0 0;
+    background: @bar-color;
+  }
+  :deep(.ant-tabs-content-holder) {
+    display: none;
+  }
+}

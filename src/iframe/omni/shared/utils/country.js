@@ -1,0 +1,1098 @@
+const country = [{
+	"tel": "376",
+	"value": "AD",
+	"label": "安道尔",
+	"simple_name": "Andorra"
+}, {
+	"tel": "971",
+	"value": "AE",
+	"label": "阿拉伯联合酋长国",
+	"simple_name": "United Arab Emirates"
+}, {
+	"tel": "93",
+	"value": "AF",
+	"label": "阿富汗",
+	"simple_name": "Afghanistan"
+}, {
+	"tel": "1268",
+	"value": "AG",
+	"label": "安提瓜和巴布达岛",
+	"simple_name": "Antigua & Barbuda"
+}, {
+	"tel": "1264",
+	"value": "AI ",
+	"label": "安圭拉",
+	"simple_name": "Anguilla"
+}, {
+	"tel": "355",
+	"value": "AL",
+	"label": "阿尔巴尼亚",
+	"simple_name": "Albania"
+}, {
+	"tel": "374",
+	"value": "AM",
+	"label": "亚美尼亚",
+	"simple_name": "Armenia"
+}, {
+	"tel": "599",
+	"value": "AN",
+	"label": "荷属安的列斯群岛",
+	"simple_name": "Netherlands Antilles"
+}, {
+	"tel": "244",
+	"value": "AO",
+	"label": "安哥拉",
+	"simple_name": "Angola"
+}, {
+	"tel": "54",
+	"value": "AR",
+	"label": "阿根廷",
+	"simple_name": "Argentina"
+}, {
+	"tel": "1684",
+	"value": "AS",
+	"label": "美国萨摩亚",
+	"simple_name": "American Samoa"
+}, {
+	"tel": "43",
+	"value": "AT",
+	"label": "奥地利",
+	"simple_name": "Austria"
+}, {
+	"tel": "61",
+	"value": "AU",
+	"label": "澳大利亚",
+	"simple_name": "Australia"
+}, {
+	"tel": "297",
+	"value": "AW",
+	"label": "阿鲁巴",
+	"simple_name": "Aruba"
+}, {
+	"tel": "994",
+	"value": "AZ",
+	"label": "阿塞拜疆",
+	"simple_name": "Azerbaijan"
+}, {
+	"tel": "1246",
+	"value": "BB",
+	"label": "巴巴多斯",
+	"simple_name": "Barbados"
+}, {
+	"tel": "880",
+	"value": "BD",
+	"label": "孟加拉国",
+	"simple_name": "Bangladesh"
+}, {
+	"tel": "32",
+	"value": "BE",
+	"label": "比利时",
+	"simple_name": "Belgium"
+}, {
+	"tel": "226",
+	"value": "BF",
+	"label": "布基纳法索",
+	"simple_name": "Burkina Faso"
+}, {
+	"tel": "359",
+	"value": "BG",
+	"label": "保加利亚",
+	"simple_name": "Bulgaria"
+}, {
+	"tel": "973",
+	"value": "BH",
+	"label": "巴林",
+	"simple_name": "Bahrain"
+}, {
+	"tel": "257",
+	"value": "BI",
+	"label": "布隆迪",
+	"simple_name": "Burundi"
+}, {
+	"tel": "229",
+	"value": "BJ",
+	"label": "贝宁",
+	"simple_name": "Benin"
+}, {
+	"tel": "1441",
+	"value": "BM",
+	"label": "百慕大群岛",
+	"simple_name": "Bermuda"
+}, {
+	"tel": "591",
+	"value": "BO",
+	"label": "玻利维亚",
+	"simple_name": "Bolivia"
+}, {
+	"tel": "55",
+	"value": "BR",
+	"label": "巴西",
+	"simple_name": "Brazil"
+}, {
+	"tel": "1242",
+	"value": "BS",
+	"label": "巴哈马",
+	"simple_name": "Bahamas"
+}, {
+	"tel": "975",
+	"value": "BT",
+	"label": "不丹",
+	"simple_name": "Bhutan"
+}, {
+	"tel": "267",
+	"value": "BW",
+	"label": "博茨瓦纳",
+	"simple_name": "Botswana"
+}, {
+	"tel": "375",
+	"value": "BY",
+	"label": "白俄罗斯",
+	"simple_name": "Belarus"
+}, {
+	"tel": "501",
+	"value": "BZ",
+	"label": "伯利兹",
+	"simple_name": "Belize"
+}, {
+	"tel": "1",
+	"value": "CA",
+	"label": "加拿大",
+	"simple_name": "Canada"
+}, {
+	"tel": "236",
+	"value": "CF",
+	"label": "中非共和国",
+	"simple_name": "Central African Republic"
+}, {
+	"tel": "242",
+	"value": "CG",
+	"label": "刚果",
+	"simple_name": "Congo - Brazzaville"
+}, {
+	"tel": "41",
+	"value": "CH",
+	"label": "瑞士",
+	"simple_name": "Switzerland"
+}, {
+	"tel": "225",
+	"value": "CI",
+	"label": "科特迪瓦",
+	"simple_name": "Côte d’Ivoire"
+}, {
+	"tel": "682",
+	"value": "CK",
+	"label": "库克群岛",
+	"simple_name": "Cook Islands"
+}, {
+	"tel": "56",
+	"value": "CL",
+	"label": "智利",
+	"simple_name": "Chile"
+}, {
+	"tel": "237",
+	"value": "CM",
+	"label": "喀麦隆",
+	"simple_name": "Cameroon"
+}, {
+	"tel": "86",
+	"value": "CN",
+	"label": "中国",
+	"simple_name": "China"
+}, {
+	"tel": "57",
+	"value": "CO",
+	"label": "哥伦比亚",
+	"simple_name": "Colombia"
+}, {
+	"tel": "506",
+	"value": "CR",
+	"label": "哥斯达黎加",
+	"simple_name": "Costa Rica"
+}, {
+	"tel": "53",
+	"value": "CU",
+	"label": "古巴",
+	"simple_name": "Cuba"
+}, {
+	"tel": "238",
+	"value": "CV",
+	"label": "佛得角",
+	"simple_name": "Cape Verde"
+}, {
+	"tel": "599",
+	"value": "CW",
+	"label": "库拉索",
+	"simple_name": "Curaçao"
+}, {
+	"tel": "357",
+	"value": "CY",
+	"label": "塞浦路斯",
+	"simple_name": "Cyprus"
+}, {
+	"tel": "420",
+	"value": "CZ",
+	"label": "捷克共和国",
+	"simple_name": "Czechia"
+}, {
+	"tel": "49",
+	"value": "DE",
+	"label": "德国",
+	"simple_name": "Germany"
+}, {
+	"tel": "246",
+	"value": "DG",
+	"label": "迭戈加西亚",
+	"simple_name": "DIEGO GARCIA"
+}, {
+	"tel": "253",
+	"value": "DJ",
+	"label": "吉布提",
+	"simple_name": "Djibouti"
+}, {
+	"tel": "45",
+	"value": "DK",
+	"label": "丹麦",
+	"simple_name": "Denmark"
+}, {
+	"tel": "1767",
+	"value": "DM",
+	"label": "多米尼克",
+	"simple_name": "Dominica"
+}, {
+	"tel": "1809",
+	"value": "DO",
+	"label": "多明尼加共和国",
+	"simple_name": "Dominican Republic"
+}, {
+	"tel": "213",
+	"value": "DZ",
+	"label": "阿尔及利亚",
+	"simple_name": "Algeria"
+}, {
+	"tel": "593",
+	"value": "EC",
+	"label": "厄瓜多尔",
+	"simple_name": "Ecuador"
+}, {
+	"tel": "372",
+	"value": "EE",
+	"label": "爱沙尼亚",
+	"simple_name": "Estonia"
+}, {
+	"tel": "20",
+	"value": "EG",
+	"label": "埃及",
+	"simple_name": "Egypt"
+}, {
+	"tel": "291",
+	"value": "ER",
+	"label": "厄立特里亚",
+	"simple_name": "Eritrea"
+}, {
+	"tel": "34",
+	"value": "ES",
+	"label": "西班牙",
+	"simple_name": "Spain"
+}, {
+	"tel": "251",
+	"value": "ET",
+	"label": "埃塞俄比亚",
+	"simple_name": "Ethiopia"
+}, {
+	"tel": "358",
+	"value": "FI",
+	"label": "芬兰",
+	"simple_name": "Finland"
+}, {
+	"tel": "679",
+	"value": "FJ",
+	"label": "斐济",
+	"simple_name": "Fiji"
+}, {
+	"tel": "500",
+	"value": "FK",
+	"label": "福克兰群岛",
+	"simple_name": "Falkland Islands"
+}, {
+	"tel": "691",
+	"value": "FM",
+	"label": "密克罗尼西亚联邦",
+	"simple_name": "Micronesia"
+}, {
+	"tel": "298",
+	"value": "FO",
+	"label": "法罗群岛",
+	"simple_name": "Faroe Islands"
+}, {
+	"tel": "33",
+	"value": "FR",
+	"label": "法国",
+	"simple_name": "France"
+}, {
+	"tel": "241",
+	"value": "GA",
+	"label": "加蓬",
+	"simple_name": "Gabon"
+}, {
+	"tel": "44",
+	"value": "GB",
+	"label": "英国",
+	"simple_name": "United Kingdom"
+}, {
+	"tel": "1473",
+	"value": "GD",
+	"label": "格林纳达",
+	"simple_name": "Grenada"
+}, {
+	"tel": "995",
+	"value": "GE",
+	"label": "格鲁吉亚",
+	"simple_name": "Georgia"
+}, {
+	"tel": "594",
+	"value": "GF",
+	"label": "法属圭亚那",
+	"simple_name": "French Guiana"
+}, {
+	"tel": "233",
+	"value": "GH",
+	"label": "加纳",
+	"simple_name": "Ghana"
+}, {
+	"tel": "350",
+	"value": "GI",
+	"label": "直布罗陀",
+	"simple_name": "Gibraltar"
+}, {
+	"tel": "299",
+	"value": "GL",
+	"label": "格陵兰岛",
+	"simple_name": "Greenland"
+}, {
+	"tel": "220",
+	"value": "GM",
+	"label": "冈比亚",
+	"simple_name": "Gambia"
+}, {
+	"tel": "224",
+	"value": "GN",
+	"label": "几内亚",
+	"simple_name": "Guinea"
+}, {
+	"tel": "590",
+	"value": "GP",
+	"label": "瓜德罗普岛",
+	"simple_name": "Guadeloupe"
+}, {
+	"tel": "240",
+	"value": "GQ",
+	"label": "赤道几内亚",
+	"simple_name": "Equatorial Guinea"
+}, {
+	"tel": "30",
+	"value": "GR",
+	"label": "希腊",
+	"simple_name": "Greece"
+}, {
+	"tel": "502",
+	"value": "GT",
+	"label": "危地马拉",
+	"simple_name": "Guatemala"
+}, {
+	"tel": "1671",
+	"value": "GU",
+	"label": "关岛",
+	"simple_name": "Guam"
+}, {
+	"tel": "245",
+	"value": "GW",
+	"label": "几内亚比绍",
+	"simple_name": "Guinea-Bissau"
+}, {
+	"tel": "592",
+	"value": "GY",
+	"label": "圭亚那",
+	"simple_name": "Guyana"
+}, {
+	"tel": "852",
+	"value": "HK",
+	"label": "中国香港",
+	"simple_name": "Hong Kong"
+}, {
+	"tel": "504",
+	"value": "HN",
+	"label": "洪都拉斯",
+	"simple_name": "Honduras"
+}, {
+	"tel": "385",
+	"value": "HR",
+	"label": "克罗地亚",
+	"simple_name": "Croatia"
+}, {
+	"tel": "509",
+	"value": "HT",
+	"label": "海地",
+	"simple_name": "Haiti"
+}, {
+	"tel": "36",
+	"value": "HU",
+	"label": "匈牙利",
+	"simple_name": "Hungary"
+}, {
+	"tel": "62",
+	"value": "ID",
+	"label": "印度尼西亚",
+	"simple_name": "Indonesia"
+}, {
+	"tel": "353",
+	"value": "IE",
+	"label": "爱尔兰",
+	"simple_name": "Ireland"
+}, {
+	"tel": "972",
+	"value": "IL",
+	"label": "以色列",
+	"simple_name": "Israel"
+}, {
+	"tel": "91",
+	"value": "IN",
+	"label": "印度",
+	"simple_name": "India"
+}, {
+	"tel": "964",
+	"value": "IQ",
+	"label": "伊拉克",
+	"simple_name": "Iraq"
+}, {
+	"tel": "98",
+	"value": "IR",
+	"label": "伊朗",
+	"simple_name": "Iran"
+}, {
+	"tel": "354",
+	"value": "IS",
+	"label": "冰岛",
+	"simple_name": "Iceland"
+}, {
+	"tel": "39",
+	"value": "IT",
+	"label": "意大利",
+	"simple_name": "Italy"
+}, {
+	"tel": "1876",
+	"value": "JM",
+	"label": "牙买加",
+	"simple_name": "Jamaica"
+}, {
+	"tel": "962",
+	"value": "JO",
+	"label": "约旦",
+	"simple_name": "Jordan"
+}, {
+	"tel": "81",
+	"value": "JP",
+	"label": "日本",
+	"simple_name": "Japan"
+}, {
+	"tel": "254",
+	"value": "KE",
+	"label": "肯尼亚",
+	"simple_name": "Kenya"
+}, {
+	"tel": "996",
+	"value": "KG",
+	"label": "吉尔吉斯斯坦",
+	"simple_name": "Kyrgyzstan"
+}, {
+	"tel": "855",
+	"value": "KH",
+	"label": "柬埔寨",
+	"simple_name": "Cambodia"
+}, {
+	"tel": "686",
+	"value": "KI",
+	"label": "基里巴斯",
+	"simple_name": "Kiribati"
+}, {
+	"tel": "269",
+	"value": "KM",
+	"label": "科摩罗",
+	"simple_name": "Comoros"
+}, {
+	"tel": "850",
+	"value": "KP",
+	"label": "朝鲜",
+	"simple_name": "North Korea"
+}, {
+	"tel": "82",
+	"value": "KR",
+	"label": "韩国",
+	"simple_name": "South Korea"
+}, {
+	"tel": "965",
+	"value": "KW",
+	"label": "科威特",
+	"simple_name": "Kuwait"
+}, {
+	"tel": "1345",
+	"value": "KY",
+	"label": "开曼群岛",
+	"simple_name": "Cayman Islands"
+}, {
+	"tel": "7",
+	"value": "KZ",
+	"label": "哈萨克斯坦",
+	"simple_name": "Kazakhstan"
+}, {
+	"tel": "856",
+	"value": "LA",
+	"label": "老挝",
+	"simple_name": "Laos"
+}, {
+	"tel": "961",
+	"value": "LB",
+	"label": "黎巴嫩",
+	"simple_name": "Lebanon"
+}, {
+	"tel": "423",
+	"value": "LI",
+	"label": "列支敦士登",
+	"simple_name": "Liechtenstein"
+}, {
+	"tel": "94",
+	"value": "LK",
+	"label": "斯里兰卡",
+	"simple_name": "Sri Lanka"
+}, {
+	"tel": "231",
+	"value": "LR",
+	"label": "利比里亚",
+	"simple_name": "Liberia"
+}, {
+	"tel": "266",
+	"value": "LS",
+	"label": "莱索托",
+	"simple_name": "Lesotho"
+}, {
+	"tel": "370",
+	"value": "LT",
+	"label": "立陶宛",
+	"simple_name": "Lithuania"
+}, {
+	"tel": "352",
+	"value": "LU",
+	"label": "卢森堡",
+	"simple_name": "Luxembourg"
+}, {
+	"tel": "371",
+	"value": "LV",
+	"label": "拉脱维亚",
+	"simple_name": "Latvia"
+}, {
+	"tel": "218",
+	"value": "LY",
+	"label": "利比亚",
+	"simple_name": "Libya"
+}, {
+	"tel": "212",
+	"value": "MA",
+	"label": "摩洛哥",
+	"simple_name": "Morocco"
+}, {
+	"tel": "377",
+	"value": "MC",
+	"label": "摩纳哥",
+	"simple_name": "Monaco"
+}, {
+	"tel": "373",
+	"value": "MD",
+	"label": "摩尔多瓦",
+	"simple_name": "Moldova"
+}, {
+	"tel": "382",
+	"value": "ME",
+	"label": "黑山",
+	"simple_name": "Montenegro"
+}, {
+	"tel": "261",
+	"value": "MG",
+	"label": "马达加斯加",
+	"simple_name": "Madagascar"
+}, {
+	"tel": "692",
+	"value": "MH",
+	"label": "马绍尔群岛共和国",
+	"simple_name": "Marshall Islands"
+}, {
+	"tel": "389",
+	"value": "MK",
+	"label": "北马其顿",
+	"simple_name": "North Macedonia"
+}, {
+	"tel": "223",
+	"value": "ML",
+	"label": "马里",
+	"simple_name": "Mali"
+}, {
+	"tel": "95",
+	"value": "MM",
+	"label": "缅甸",
+	"simple_name": "Myanmar"
+}, {
+	"tel": "976",
+	"value": "MN",
+	"label": "蒙古",
+	"simple_name": "Mongolia"
+}, {
+	"tel": "853",
+	"value": "MO",
+	"label": "中国澳门",
+	"simple_name": "Macao"
+}, {
+	"tel": "1670",
+	"value": "MP",
+	"label": "北马里亚纳群岛",
+	"simple_name": "Northern Mariana Islands"
+}, {
+	"tel": "596",
+	"value": "MQ",
+	"label": "马提尼克",
+	"simple_name": "Martinique"
+}, {
+	"tel": "222",
+	"value": "MR",
+	"label": "毛里塔尼亚",
+	"simple_name": "Mauritania"
+}, {
+	"tel": "1664",
+	"value": "MS",
+	"label": "蒙特塞拉特岛",
+	"simple_name": "Montserrat"
+}, {
+	"tel": "356",
+	"value": "MT",
+	"label": "马耳他",
+	"simple_name": "Malta"
+}, {
+	"tel": "230",
+	"value": "MU",
+	"label": "毛里求斯",
+	"simple_name": "Mauritius"
+}, {
+	"tel": "960",
+	"value": "MV",
+	"label": "马尔代夫",
+	"simple_name": "Maldives"
+}, {
+	"tel": "265",
+	"value": "MW",
+	"label": "马拉维",
+	"simple_name": "Malawi"
+}, {
+	"tel": "52",
+	"value": "MX",
+	"label": "墨西哥",
+	"simple_name": "Mexico"
+}, {
+	"tel": "60",
+	"value": "MY",
+	"label": "马来西亚",
+	"simple_name": "Malaysia"
+}, {
+	"tel": "258",
+	"value": "MZ",
+	"label": "莫桑比克",
+	"simple_name": "Mozambique"
+}, {
+	"tel": "264",
+	"value": "NA",
+	"label": "纳米比亚",
+	"simple_name": "Namibia"
+}, {
+	"tel": "687",
+	"value": "NC",
+	"label": "新喀里多尼亚",
+	"simple_name": "New Caledonia"
+}, {
+	"tel": "227",
+	"value": "NE",
+	"label": "尼日尔",
+	"simple_name": "Niger"
+}, {
+	"tel": "672",
+	"value": "NF",
+	"label": "诺福克岛",
+	"simple_name": "Norfolk Island"
+}, {
+	"tel": "234",
+	"value": "NG",
+	"label": "尼日利亚",
+	"simple_name": "Nigeria"
+}, {
+	"tel": "505",
+	"value": "NI",
+	"label": "尼加拉瓜",
+	"simple_name": "Nicaragua"
+}, {
+	"tel": "31",
+	"value": "NL",
+	"label": "荷兰",
+	"simple_name": "Netherlands"
+}, {
+	"tel": "47",
+	"value": "NO",
+	"label": "挪威",
+	"simple_name": "Norway"
+}, {
+	"tel": "977",
+	"value": "NP",
+	"label": "尼泊尔",
+	"simple_name": "Nepal"
+}, {
+	"tel": "674",
+	"value": "NR",
+	"label": "瑙鲁",
+	"simple_name": "Nauru"
+}, {
+	"tel": "683",
+	"value": "NU",
+	"label": "纽埃",
+	"simple_name": "Niue"
+}, {
+	"tel": "64",
+	"value": "NZ",
+	"label": "新西兰",
+	"simple_name": "New Zealand"
+}, {
+	"tel": "968",
+	"value": "OM",
+	"label": "阿曼",
+	"simple_name": "Oman"
+}, {
+	"tel": "507",
+	"value": "PA",
+	"label": "巴拿马",
+	"simple_name": "Panama"
+}, {
+	"tel": "51",
+	"value": "PE",
+	"label": "秘鲁",
+	"simple_name": "Peru"
+}, {
+	"tel": "689",
+	"value": "PF",
+	"label": "法属波利尼西亚",
+	"simple_name": "French Polynesia"
+}, {
+	"tel": "675",
+	"value": "PG",
+	"label": "巴布亚新几内亚",
+	"simple_name": "Papua New Guinea"
+}, {
+	"tel": "63",
+	"value": "PH",
+	"label": "菲律宾",
+	"simple_name": "Philippines"
+}, {
+	"tel": "92",
+	"value": "PK",
+	"label": "巴基斯坦",
+	"simple_name": "Pakistan"
+}, {
+	"tel": "48",
+	"value": "PL",
+	"label": "波兰",
+	"simple_name": "Poland"
+}, {
+	"tel": "1787",
+	"value": "PR",
+	"label": "波多黎各",
+	"simple_name": "Puerto Rico"
+}, {
+	"tel": "351",
+	"value": "PT",
+	"label": "葡萄牙",
+	"simple_name": "Portugal"
+}, {
+	"tel": "680",
+	"value": "PW",
+	"label": "帕劳",
+	"simple_name": "Palau"
+}, {
+	"tel": "595",
+	"value": "PY",
+	"label": "巴拉圭",
+	"simple_name": "Paraguay"
+}, {
+	"tel": "974",
+	"value": "QA",
+	"label": "卡塔尔",
+	"simple_name": "Qatar"
+}, {
+	"tel": "262",
+	"value": "RE",
+	"label": "留尼汪",
+	"simple_name": "Réunion"
+}, {
+	"tel": "40",
+	"value": "RO",
+	"label": "罗马尼亚",
+	"simple_name": "Romania"
+}, {
+	"tel": "381",
+	"value": "RS",
+	"label": "塞尔维亚",
+	"simple_name": "Serbia"
+}, {
+	"tel": "7",
+	"value": "RU",
+	"label": "俄罗斯",
+	"simple_name": "Russia"
+}, {
+	"tel": "250",
+	"value": "RW",
+	"label": "卢旺达",
+	"simple_name": "Rwanda"
+}, {
+	"tel": "966",
+	"value": "SA",
+	"label": "沙特阿拉伯",
+	"simple_name": "Saudi Arabia"
+}, {
+	"tel": "677",
+	"value": "SB",
+	"label": "所罗门群岛",
+	"simple_name": "Solomon Islands"
+}, {
+	"tel": "248",
+	"value": "SC",
+	"label": "塞舌尔",
+	"simple_name": "Seychelles"
+}, {
+	"tel": "249",
+	"value": "SD",
+	"label": "苏丹",
+	"simple_name": "Sudan"
+}, {
+	"tel": "46",
+	"value": "SE",
+	"label": "瑞典",
+	"simple_name": "Sweden"
+}, {
+	"tel": "65",
+	"value": "SG",
+	"label": "新加坡",
+	"simple_name": "Singapore"
+}, {
+	"tel": "290",
+	"value": "SH",
+	"label": "圣赫勒拿岛",
+	"simple_name": "St. Helena"
+}, {
+	"tel": "386",
+	"value": "SI",
+	"label": "斯洛文尼亚",
+	"simple_name": "Slovenia"
+}, {
+	"tel": "421",
+	"value": "SK",
+	"label": "斯洛伐克",
+	"simple_name": "Slovakia"
+}, {
+	"tel": "232",
+	"value": "SL",
+	"label": "塞拉利昂",
+	"simple_name": "Sierra Leone"
+}, {
+	"tel": "378",
+	"value": "SM",
+	"label": "圣马力诺",
+	"simple_name": "San Marino"
+}, {
+	"tel": "221",
+	"value": "SN",
+	"label": "塞内加尔",
+	"simple_name": "Senegal"
+}, {
+	"tel": "252",
+	"value": "SO",
+	"label": "索马里",
+	"simple_name": "Somalia"
+}, {
+	"tel": "597",
+	"value": "SR",
+	"label": "苏里南",
+	"simple_name": "Suriname"
+}, {
+	"tel": "211",
+	"value": "SS",
+	"label": "南苏丹",
+	"simple_name": "South Sudan"
+}, {
+	"tel": "239",
+	"value": "ST",
+	"label": "圣多美和普林西比",
+	"simple_name": "São Tomé & Príncipe"
+}, {
+	"tel": "503",
+	"value": "SV",
+	"label": "萨尔瓦多",
+	"simple_name": "El Salvador"
+}, {
+	"tel": "963",
+	"value": "SY",
+	"label": "叙利亚",
+	"simple_name": "Syria"
+}, {
+	"tel": "268",
+	"value": "SZ",
+	"label": "斯威士兰",
+	"simple_name": "Eswatini"
+}, {
+	"tel": "1649",
+	"value": "TC",
+	"label": "特克斯和凯科斯群岛",
+	"simple_name": "Turks & Caicos Islands"
+}, {
+	"tel": "235",
+	"value": "TD",
+	"label": "乍得",
+	"simple_name": "Chad"
+}, {
+	"tel": "228",
+	"value": "TG",
+	"label": "多哥",
+	"simple_name": "Togo"
+}, {
+	"tel": "66",
+	"value": "TH",
+	"label": "泰国",
+	"simple_name": "Thailand"
+}, {
+	"tel": "992",
+	"value": "TJ",
+	"label": "塔吉克斯坦",
+	"simple_name": "Tajikistan"
+}, {
+	"tel": "670",
+	"value": "TL",
+	"label": "东帝汶",
+	"simple_name": "Timor-Leste"
+}, {
+	"tel": "993",
+	"value": "TM",
+	"label": "土库曼斯坦",
+	"simple_name": "Turkmenistan"
+}, {
+	"tel": "216",
+	"value": "TN",
+	"label": "突尼斯",
+	"simple_name": "Tunisia"
+}, {
+	"tel": "676",
+	"value": "TO",
+	"label": "汤加",
+	"simple_name": "Tonga"
+}, {
+	"tel": "90",
+	"value": "TR",
+	"label": "土耳其",
+	"simple_name": "Turkey"
+}, {
+	"tel": "1868",
+	"value": "TT",
+	"label": "特立尼达和多巴哥",
+	"simple_name": "Trinidad and Tobago"
+}, {
+	"tel": "688",
+	"value": "TV",
+	"label": "图瓦卢",
+	"simple_name": "Tuvalu"
+}, {
+	"tel": "886",
+	"value": "TW",
+	"label": "中国台湾",
+	"simple_name": "Taiwan"
+}, {
+	"tel": "255",
+	"value": "TZ",
+	"label": "坦桑尼亚",
+	"simple_name": "Tanzania"
+}, {
+	"tel": "380",
+	"value": "UA",
+	"label": "乌克兰",
+	"simple_name": "Ukraine"
+}, {
+	"tel": "256",
+	"value": "UG",
+	"label": "乌干达",
+	"simple_name": "Uganda"
+}, {
+	"tel": "1",
+	"value": "US",
+	"label": "美国",
+	"simple_name": "United States"
+}, {
+	"tel": "598",
+	"value": "UY",
+	"label": "乌拉圭",
+	"simple_name": "Uruguay"
+}, {
+	"tel": "998",
+	"value": "UZ",
+	"label": "乌兹别克斯坦",
+	"simple_name": "Uzbekistan"
+}, {
+	"tel": "379",
+	"value": "VA",
+	"label": "梵蒂冈城",
+	"simple_name": "Vatican City"
+}, {
+	"tel": "58",
+	"value": "VE",
+	"label": "委内瑞拉",
+	"simple_name": "Venezuela"
+}, {
+	"tel": "84",
+	"value": "VN",
+	"label": "越南",
+	"simple_name": "Vietnam"
+}, {
+	"tel": "678",
+	"value": "VU",
+	"label": "瓦努阿图",
+	"simple_name": "Vanuatu"
+}, {
+	"tel": "685",
+	"value": "WS",
+	"label": "萨摩亚",
+	"simple_name": "Samoa"
+}, {
+	"tel": "967",
+	"value": "YE",
+	"label": "也门",
+	"simple_name": "Yemen"
+}, {
+	"tel": "262",
+	"value": "YT",
+	"label": "马约特岛",
+	"simple_name": "Mayotte"
+}, {
+	"tel": "27",
+	"value": "ZA",
+	"label": "南非",
+	"simple_name": "South Africa"
+}, {
+	"tel": "260",
+	"value": "ZM",
+	"label": "赞比亚",
+	"simple_name": "Zambia"
+}, {
+	"tel": "263",
+	"value": "ZW",
+	"label": "津巴布韦",
+	"simple_name": "Zimbabwe"
+}]
+
+export default country

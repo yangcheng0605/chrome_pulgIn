@@ -1,0 +1,62 @@
+// Modal content is rendered through a portal; namespace its styles explicitly.
+.iframe-device-remove-modal,
+.iframe-settings-logout-modal {
+  .ant-modal {
+    max-width: calc(100% - 28px);
+    padding-bottom: 0;
+  }
+  .ant-modal-content {
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 16px 48px rgba(17, 57, 43, 0.2);
+  }
+  .ant-modal-header {
+    padding: 16px;
+    border-bottom: 0;
+  }
+  .ant-modal-title {
+    padding-right: 24px;
+    overflow-wrap: anywhere;
+    color: #18372e;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .ant-modal-body {
+    padding: 0 16px 18px;
+    color: #526c60;
+    font-size: 12px;
+  }
+  .ant-modal-body p {
+    margin: 0;
+  }
+  .ant-modal-footer {
+    display: flex;
+    gap: 8px;
+    padding: 0 16px 16px;
+    border-top: 0;
+  }
+  .ant-modal-footer .ant-btn {
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    min-height: 40px;
+    padding: 8px 10px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+    margin: 0;
+    border-color: #dce8e2;
+    border-radius: 9px;
+    color: #31594a;
+    box-shadow: none;
+  }
+  .ant-modal-footer .ant-btn-primary {
+    border-color: #08a969;
+    background: #08a969;
+    color: #fff;
+  }
+  .ant-modal-footer .ant-btn-primary:hover {
+    border-color: #07985f;
+    background: #07985f;
+  }
+}

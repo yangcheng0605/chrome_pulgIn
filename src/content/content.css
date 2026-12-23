@@ -1,0 +1,67 @@
+.NXL_floating_box {
+  z-index: 30000;
+  white-space: normal;
+  position: fixed;
+  bottom: 25%;
+  right: 0;
+  width: 150px;
+  height: 60px;
+  transition: transform .3s ease 0s;
+  transform: translateX(100px);
+}
+.NXL_floating_box.show {
+  transform: translateX(2px)
+}
+.NXL_floating_box.show .NXL_close_button{
+  opacity: 1;
+}
+.NXL_floating_blank{
+  height: 20px;
+}
+.NXL_button_box{
+  background: #fff;
+  padding: 2px;
+  border-radius: 20px 0 0 20px;
+  box-shadow: rgba(38, 38, 38, 0.16) 0px 2px 8px;
+}
+
+.NXL_floating_button {
+  width: 100%;
+  color: #00a062;
+  background-color: #fff;
+  border: none;
+  border-radius: 20px 0 0 20px;
+  position: relative;
+  cursor: pointer;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  transition: transform .3s ease 0s;
+}
+.NXL_floating_button .NXL_floating_text{
+  margin-left: 10px;
+  font-size: 16px;
+}
+.NXL_floating_button:hover{
+  background: rgb(231, 247, 241);
+}
+.NXL_close_button {
+  opacity: 0;
+  position: absolute;
+  top: -10px;
+  right: 7px;
+  color: rgb(255, 255, 255);
+  width: 20px;
+  height: 20px;
+  line-height: 18px;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  margin-bottom: 0.5em;
+  border-radius: 66%;
+  transition: opacity 0.3s ease 0s;
+ 
+
+  /* margin-bottom: 10px; */
+}

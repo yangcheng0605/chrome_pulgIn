@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>NXLink Extension 客户网页用例</title>
+<h1>NXLink Extension 客户网页用例</h1>
+<p>在测试环境使用。电话输入默认是合成号码，发送会触发扩展拨号。</p>
+<label>邮箱 <input id="email" autocomplete="off"></label>
+<label>密码 <input id="password" type="password" autocomplete="off"></label>
+<label>区域编号 <input id="service" type="number" value="1"></label>
+<button id="login">网页登录</button>
+<button id="sso">SSO</button>
+<hr>
+<label>国家码 <input id="country" value="1"></label>
+<label>号码 <input id="number" value="2025550100"></label>
+<button id="call">外呼</button>
+<label>通话 ID <input id="callId"></label>
+<button id="hangup">普通挂断</button>
+<button id="survey">满意度挂断</button>
+<hr>
+<pre id="output" aria-live="polite"></pre>
+<script>
+  const byId = id => document.getElementById(id);
+  const page = new URL(location.href).searchParams.get('page') || 'A';
+  const callbacks = [];
+  window.customerFixture = {
+    callbacks,
+    post(message) { window.postMessage(message, '*'); }
+  };
+  window.addEventListener('message', ({ source, data }) => {
+    if (source !== window || !data || !(data.nxlinkType ||
+        data.type === 'extensionClose' || data.test === 'Received')) return;
+    const record = { page, sequence: callbacks.length + 1, elapsedMs: performance.now(), data };
+    callbacks.push(record);
+    byId('output').textContent += JSON.stringify(record) + '\n';
+    if (data.nxlinkType === 'dialStatus' && data.content?.callId) {
+      byId('callId').value = data.content.callId;
+    }
+  });
+  function login(loginMethod) {
+    const content = { loginMethod, service: Number(byId('service').value) };
+    if (loginMethod === 0) {
+      content.email = byId('email').value;
+      content.password = byId('password').value;
+      byId('password').value = '';
+    }
+    customerFixture.post({ type: 'login', message: { type: 'init', content } });
+  }
+  byId('login').onclick = () => login(0);
+  byId('sso').onclick = () => login(1);
+  byId('call').onclick = () => customerFixture.post({
+    type: 'callOut',
+    message: {
+      type: 'callOut',
+      content: {
+        caller: '', callee: byId('number').value, countryCode: byId('country').value,
+        orderId: 'synthetic-order', params: '{"case":"extension-fixture"}'
+      }
+    }
+  });
+  for (const [id, hangupType] of [['hangup', 1], ['survey', 2]]) {
+    byId(id).onclick = () => customerFixture.post({
+      type: 'hangupConfig',
+      content: { callId: byId('callId').value, hangupType }
+    });
+  }
+</script>
+</html>

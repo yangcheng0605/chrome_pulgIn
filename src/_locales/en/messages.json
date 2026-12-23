@@ -1,0 +1,85 @@
+{
+  "extended": {
+    "message": "Extended"
+  },
+  "extendedTitle": {
+    "message": "Extended Set"
+  },
+ "extended_page_title": {
+    "message": "Floating Button"
+  },
+  "extended_page_description": {
+    "message": "When enabled, the page displays a hover button to activate the extension"
+  },
+  "domainFlag": {
+    "message": "Domain Flag"
+  },
+  "domainFlag_description": {
+    "message": "When enabled, extension will record the latest identification page. When opening a non identification page, communication data will continue to be sent to the identified page of the record"
+  },
+  "serviceAddress": {
+    "message": "Dirección de servicio"
+  },
+  "serviceAddress_description": {
+    "message": "La Dirección de interacción entre la extensión y el lado del servicio se reemplazará por la dirección de servicio rellenada actualmente."
+  },
+  "callout": {
+    "message": "Callout"
+  },
+  "calloutTitle": {
+    "message": "Call Set"
+  },
+  "callout_page_title": {
+    "message": "Page number recognition"
+  },
+  "callout_page_description": {
+    "message": "When enabled, it can automatically recognize phone numbers on the page and directly invoke the plugin for making calls"
+  },
+  "callback": {
+    "message": "Callback"
+  },
+  "callbackTitle": {
+    "message": "Callback Set"
+  },
+
+  "callback_page_title": {
+    "message": "Extension Screen Pop"
+  },
+  "callback_page_description": {
+    "message": "Enable incoming call screen pops for CC accounts. Omni uses the platform screen pop setting."
+  },
+  "select": {
+    "message": "Please Select"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "callbackURL": {
+    "message": "Callback URL"
+  },
+  "supportedVariables": {
+    "message": "Supported variables"
+  },
+  "callerNumber": {
+    "message": "Incoming Caller Number"
+  },
+  "calleeNumber": {
+    "message": "Incoming callee Number"
+  },
+  "sipNumber": {
+    "message": "Sip Number"
+  },
+  "agentAccount": {
+    "message": "Agent Account"
+  },
+  "groupNames": {
+    "message": "Agent group name"
+  },
+  "campaignId": {
+    "message": "Unique value for campaign"
+  },
+  "callId": {
+    "message": "Unique value for call"
+  }
+  
+}

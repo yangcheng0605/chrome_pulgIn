@@ -1,0 +1,83 @@
+{
+  "extended": {
+    "message": "Extendido"
+  },
+  "extendedTitle": {
+    "message": "Configuración Extendida"
+  },
+  "extended_page_title": {
+    "message": "Botón Flotante"
+  },
+  "extended_page_description": {
+    "message": "Cuando está habilitado, la página muestra un botón flotante para activar la extensión"
+  },
+  "domainFlag": {
+    "message": "Logotipo del nombre de dominio"
+  },
+  "domainFlag_description": {
+    "message": "La extensión registrará la última página de identificación, y cuando se abra la página no identificada, los datos de comunicación continuarán enviándose a la página de identificación registrada."
+  },
+  "serviceAddress": {
+    "message": "Service Address"
+  },
+  "serviceAddress_description": {
+    "message": "The interaction address between the extension and the server will be replaced with the currently filled service address"
+  },
+  "callout": {
+    "message": "Llamada"
+  },
+  "calloutTitle": {
+    "message": "Configuración de Llamada"
+  },
+  "callout_page_title": {
+    "message": "Reconocimiento de Números de Página"
+  },
+  "callout_page_description": {
+    "message": "Cuando está habilitado, puede reconocer automáticamente los números de teléfono en la página e invocar directamente el complemento para realizar llamadas"
+  },
+  "callback": {
+    "message": "Retorno de Llamada"
+  },
+  "callbackTitle": {
+    "message": "Configuración de Retorno de Llamada"
+  },
+  "callback_page_title": {
+    "message": "Pantalla emergente de la extensión"
+  },
+  "callback_page_description": {
+    "message": "Activa las ventanas de llamadas entrantes para las cuentas de CC. Omni usa la configuración de la plataforma."
+  },
+  "select": {
+    "message": "Por favor selecciona"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "callbackURL": {
+    "message": "URL de Devolución de Llamada"
+  },
+  "supportedVariables": {
+    "message": "Variables admitidas"
+  },
+  "callerNumber": {
+    "message": "Número de Llamante Entrante"
+  },
+  "calleeNumber": {
+    "message": "Número de Llamado Entrante"
+  },
+  "sipNumber": {
+    "message": "Número SIP"
+  },
+  "agentAccount": {
+    "message": "Cuenta de Agente"
+  },
+  "groupNames": {
+    "message": "Nombre del Grupo de asientos"
+  },
+  "campaignId": {
+    "message": "Valor único para la campaña"
+  },
+  "callId": {
+    "message": "Valor único para la llamada"
+  }
+}

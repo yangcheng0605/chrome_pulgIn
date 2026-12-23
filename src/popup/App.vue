@@ -1,32 +1,27 @@
 <template>
   <main class="wrapper">
     <router-view />
-    <!-- <Test msg="Tank_plugin"/> -->
-      <!-- <div id="shopify-section-home" class="shopify-section">
-        <div class="homepage">
-        </div>
-      </div> -->
     </main>
 </template>
 
 <script>
-import Test from '../test/Test.vue'
-
+import "@/assets/styles.less";
 export default {
   name: 'App',
   components: {
-    // Test
   }
 }
 </script>
 
 <style>
+body{
+  margin: 0;
+}
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-align: center;
   color: #2c3e50;
-  margin-top: 60px;
 }
 </style>
